@@ -1,0 +1,59 @@
+/* HOME 2 — ORGANIC. Edit this block to retheme the entire homepage. */
+.home-two {
+  --brand: #42adb3;
+  --brand-grey: #6c6867;
+  --primary: #087e7c;
+  --ink: #273e3d;
+  --muted: #607574;
+  --paper: #faf7ef;
+  --surface: #fffdf8;
+  --white: #ffffff;
+  --tint: #e1f1ed;
+  --accent: #c88f76;
+  --accent-soft: #f0ded1;
+  --line: #cdded7;
+  --dark: #174946;
+  --shadow: #1f6a5b18;
+  --font-body: 'DM Sans', sans-serif;
+  --font-heading: 'Manrope', sans-serif;
+  --font-hand: 'Cormorant Garamond', Georgia, serif;
+  --heading-weight: 700;
+}
+.home-two .hero-section { padding-top: 25px; padding-bottom: 60px; gap: 42px; }
+.home-two .hero-section::before { content: ''; position: absolute; z-index: -1; width: 610px; height: 520px; right: -90px; top: 45px; border-radius: 52% 48% 31% 69% / 56% 35% 65% 44%; background: var(--tint); animation: en-breathe 8s ease-in-out infinite; }
+.home-two .hero-visual { height: 540px; border-radius: 50% 42% 46% 34% / 40% 45% 50% 60%; border: 8px solid var(--paper); box-shadow: 18px 20px 0 var(--brand); }
+.home-two .hero-visual img { object-position: 54% center; }
+.home-two .hero-mantra { right: 30px; bottom: 45px; border-radius: 52% 48% 43% 57%; border: 0; padding: 26px 32px; background: var(--accent-soft); font-size: 23px; font-weight: 600; }
+.home-two .purpose-section { background: var(--tint); border-radius: 50% 50% 48% 52% / 5% 6% 5% 6%; }
+.home-two .purpose-food-image { border-radius: 44% 56% 48% 52% / 40% 44% 56% 60%; box-shadow: 13px 15px 0 var(--paper); }
+.home-two .science-icon { background: var(--surface); }
+.home-two .purpose-leaf { width: 110px; }
+.home-two .services-section { padding-bottom: 100px; }
+.home-two .services-inner { gap: 45px; }
+.home-two .services-intro { text-align: center; margin: auto; }
+.home-two .services-description { margin-inline: auto; }
+.home-two .service-card { border: 0; padding: 36px 28px; border-radius: 38px 48px 34px 45px; background: var(--tint); }
+.home-two .service-card:nth-child(even) { background: var(--accent-soft); translate: 0 18px; }
+.home-two .service-icon { background: var(--surface); }
+.home-two .service-card:hover { box-shadow: 0 18px 40px var(--shadow); }
+.home-two .research-section { background: var(--accent-soft); border-radius: 50% 50% 0 0 / 5% 6% 0 0; }
+.home-two .research-image { border: 8px solid var(--paper); border-radius: 49% 51% 38% 62% / 54% 41% 59% 46%; }
+.home-two .research-proof { border: 0; border-radius: 45px 28px 45px 28px; }
+.home-two .research-stat strong { color: var(--primary); }
+.home-two .testimonials-section { background: var(--paper); }
+.home-two .testimonial-card { border: 0; border-radius: 32px 32px 32px 8px; background: var(--tint); }
+.home-two .testimonial-card:nth-child(2) { background: var(--accent-soft); }
+.home-two .testimonial-avatar { background: var(--surface); }
+.home-two .contact-section { border-radius: 50% 50% 0 0 / 5% 6% 0 0; background: var(--dark); }
+.home-two .contact-form { border-radius: 36px 36px 36px 8px; }
+.home-two .footer-newsletter button { background: var(--primary); }
+@media(max-width: 920px) { .home-two .hero-visual { height: 440px; } .home-two .hero-section::before { width: 45vw; height: 400px; right: -30px; } }
+@media(max-width: 700px) {
+  .home-two .hero-section { padding-top: 20px; padding-bottom: 70px; }
+  .home-two .hero-visual { height: 290px; border-width: 5px; box-shadow: 9px 12px 0 var(--brand); }
+  .home-two .hero-section::before { width: 90%; height: 350px; top: auto; bottom: 50px; }
+  .home-two .hero-mantra { font-size: 19px; bottom: 38px; right: 0; }
+  .home-two .purpose-section, .home-two .research-section, .home-two .contact-section { border-radius: 45% 45% 0 0 / 1.5% 1.5% 0 0; }
+  .home-two .service-card { border-radius: 28px; padding: 25px 18px; }
+  .home-two .service-card:nth-child(even) { translate: none; }
+}

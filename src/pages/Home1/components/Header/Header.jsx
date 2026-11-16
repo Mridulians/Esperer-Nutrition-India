@@ -1,5 +1,5 @@
-import logo from "../../assets/Logo.png";
-import "./Header.css";
+import { FiMenu } from "react-icons/fi";
+import logo from "../../../../assets/Logo.png";
 
 const Header = () => {
   return (
@@ -38,10 +38,9 @@ const Header = () => {
         </a>
       </nav>
 
-      <details className="mobile-menu">
+      <details className="mobile-menu" onClick={(event) => { if (event.target.closest("a")) event.currentTarget.open = false; }}>
         <summary aria-label="Open navigation menu">
-          <span />
-          <span />
+          <FiMenu aria-hidden="true" />
         </summary>
         <nav className="mobile-menu-panel" aria-label="Mobile navigation">
           <a href="#home">Home</a>

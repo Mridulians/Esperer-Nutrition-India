@@ -1,58 +1,13 @@
-import contactBackground from '../../assets/getInTouchbg.png'
-import footerBackground from '../../assets/footerBgImg.png'
-import logo from '../../assets/Logo.png'
-import './Footer.css'
+import { FiPhone, FiMail, FiMapPin, FiLinkedin, FiInstagram, FiYoutube } from "react-icons/fi";
+import { FiArrowRight } from "react-icons/fi";
+import contactBackground from '../../../../assets/getInTouchbg.png'
+import footerBackground from '../../../../assets/footerBgImg.png'
+import logo from '../../../../assets/Logo.png'
 
-const ContactIcon = ({ kind }) => {
-	const paths = {
-		phone: (
-			<path d="M7.2 4.5 9.5 8l-1.4 1.8a13.2 13.2 0 0 0 6.1 6.1l1.8-1.4 3.5 2.3-.7 3c-.2.8-1 1.3-1.8 1.2C9.6 20 4 14.4 3 7c-.1-.8.4-1.6 1.2-1.8l3-.7Z" />
-		),
-		email: (
-			<>
-				<rect x="3.5" y="5.5" width="17" height="13" rx="2" />
-				<path d="m4.5 7 7.5 6 7.5-6" />
-			</>
-		),
-		location: (
-			<>
-				<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" />
-				<circle cx="12" cy="10" r="2.2" />
-			</>
-		),
-	}
-
-	return (
-		<span className="contact-icon" aria-hidden="true">
-			<svg viewBox="0 0 24 24" fill="none">{paths[kind]}</svg>
-		</span>
-	)
-}
-
-const SocialIcon = ({ network }) => {
-	const icons = {
-		linkedin: <path d="M7 9v8M7 6.5v.1M11 17v-8h3v1.2c.5-.9 1.3-1.4 2.4-1.4 2 0 2.6 1.3 2.6 3.4V17h-3v-4.1c0-1-.2-1.7-1.2-1.7s-1.6.7-1.6 1.7V17h-2.2Z" />,
-		instagram: (
-			<>
-				<rect x="5" y="5" width="14" height="14" rx="4" />
-				<circle cx="12" cy="12" r="3.2" />
-				<circle cx="16.5" cy="7.8" r=".7" fill="currentColor" stroke="none" />
-			</>
-		),
-		youtube: (
-			<>
-				<rect x="3.5" y="6" width="17" height="12" rx="3" />
-				<path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none" />
-			</>
-		),
-	}
-
-	return (
-		<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-			{icons[network]}
-		</svg>
-	)
-}
+const contactIcons = { phone: FiPhone, email: FiMail, location: FiMapPin };
+const ContactIcon = ({ kind }) => { const Icon = contactIcons[kind]; return <span className="contact-icon" aria-hidden="true"><Icon /></span>; };
+const socialIcons = { linkedin: FiLinkedin, instagram: FiInstagram, youtube: FiYoutube };
+const SocialIcon = ({ network }) => { const Icon = socialIcons[network]; return <Icon aria-hidden="true" />; };
 
 const Footer = () => {
 	return (
@@ -71,7 +26,7 @@ const Footer = () => {
 							Have questions or need guidance? Our team is here to support you at every step.
 						</p>
 						<a className="contact-explore" href="#about">
-							Explore More <span aria-hidden="true">→</span>
+							Explore More <FiArrowRight aria-hidden="true" />
 						</a>
 					</div>
 
@@ -90,7 +45,7 @@ const Footer = () => {
 						<label className="visually-hidden" htmlFor="contact-message">Your Message</label>
 						<textarea id="contact-message" name="message" placeholder="Your Message *" rows="3" required />
 						<button className="contact-submit" type="submit">
-							Send Message <span aria-hidden="true">→</span>
+							Send Message <FiArrowRight aria-hidden="true" />
 						</button>
 					</form>
 
@@ -145,7 +100,7 @@ const Footer = () => {
 							<form action="mailto:hello@esperernutrition.com" method="post" encType="text/plain">
 								<label className="visually-hidden" htmlFor="newsletter-email">Your email address</label>
 								<input id="newsletter-email" name="email" type="email" placeholder="Your email address" autoComplete="email" required />
-								<button type="submit" aria-label="Subscribe by email"><span aria-hidden="true">→</span></button>
+								<button type="submit" aria-label="Subscribe by email"><FiArrowRight aria-hidden="true" /></button>
 							</form>
 						</div>
 					</div>

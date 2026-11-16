@@ -1,0 +1,87 @@
+/* HOME 3 — CINEMATIC. The complete palette and font choices live here. */
+.home-three {
+  --brand: #42adb3;
+  --brand-grey: #6c6867;
+  --primary: #007e83;
+  --ink: #183e40;
+  --muted: #657e7f;
+  --paper: #eff6f4;
+  --surface: #ffffff;
+  --white: #ffffff;
+  --tint: #def1ee;
+  --accent: #63dad5;
+  --accent-soft: #d7efeb;
+  --line: #b8d8d5;
+  --dark: #0c3135;
+  --shadow: #082d3626;
+  --overlay: #082d36cc;
+  --overlay-clear: #082d3610;
+  --glass: #fffffff0;
+  --night-line: #ffffff30;
+  --night-copy: #d2e3e0;
+  --font-body: 'DM Sans', sans-serif;
+  --font-heading: 'Manrope', sans-serif;
+  --font-hand: 'Cormorant Garamond', Georgia, serif;
+  --heading-weight: 600;
+}
+.home-three .site-header { position: absolute; top: 24px; left: 0; right: 0; min-height: 88px; padding: 13px 30px; background: var(--glass); backdrop-filter: blur(15px); border-radius: 16px; width: min(1340px, calc(100% - 64px)); gap: 28px; }
+.home-three .brand { width: 150px; justify-self: center; }
+.home-three .header-cta { background: var(--primary); color: var(--white); border: 0; }
+.home-three .hero-section { display: flex; align-items: center; width: 100%; min-height: 810px; padding: 180px max(6vw, calc((100vw - 1240px) / 2)) 85px; background: linear-gradient(90deg, var(--overlay) 0%, var(--overlay-clear) 78%), var(--hero-image) center 40% / cover; color: var(--white); }
+.home-three .hero-visual { display: none; }
+.home-three .hero-copy { max-width: 630px; padding-bottom: 0; }
+.home-three .hero-copy h1 { font-size: clamp(48px, 5.2vw, 77px); letter-spacing: -.055em; }
+.home-three .hero-eyebrow { color: var(--accent); }
+.home-three .hero-description { color: var(--night-copy); max-width: 440px; }
+.home-three .button-primary { background: var(--accent); border-color: var(--accent); color: var(--dark); }
+.home-three .button-secondary { border-color: var(--night-line); color: var(--white); }
+.home-three .hero-mantra { right: 6%; bottom: 70px; padding: 0; background: transparent; border: 0; box-shadow: none; color: var(--white); font-size: 26px; max-width: 190px; }
+.home-three .hero-mantra br { display: block; }
+.home-three .purpose-section { background: var(--dark); color: var(--white); padding: 100px 0; }
+.home-three .purpose-description, .home-three .science-item p { color: var(--night-copy); }
+.home-three .purpose-eyebrow { color: var(--accent); }
+.home-three .purpose-link { color: var(--accent); }
+.home-three .purpose-leaf { display: none; }
+.home-three .purpose-food-image { height: 440px; border-radius: 130px 130px 12px 12px; }
+.home-three .science-icon { background: transparent; border: 1px solid var(--night-line); color: var(--accent); }
+.home-three .services-section { background: var(--paper); }
+.home-three .services-inner { grid-template-columns: .8fr 1.2fr; align-items: center; gap: 65px; }
+.home-three .services-list { grid-template-columns: 1fr 1fr; gap: 18px; }
+.home-three .service-card { border: 0; border-radius: 10px; padding: 30px; box-shadow: 0 8px 35px var(--shadow); }
+.home-three .service-icon { border-radius: 12px; }
+.home-three .research-section { background: var(--dark); color: var(--white); }
+.home-three .research-inner { grid-template-columns: 1fr 1fr; }
+.home-three .research-image { max-width: 420px; height: 310px; width: 100%; border-radius: 12px; justify-self: end; aspect-ratio: auto; }
+.home-three .research-eyebrow, .home-three .research-link { color: var(--accent); }
+.home-three .research-description { color: var(--night-copy); }
+.home-three .research-proof { grid-column: 1 / -1; background: transparent; border: 0; border-radius: 0; padding: 35px 0 0; border-top: 1px solid var(--night-line); }
+.home-three .research-stats { grid-template-columns: repeat(3,1fr); gap: 30px; }
+.home-three .research-stat strong { font-size: 49px; color: var(--accent); }
+.home-three .research-stat p { color: var(--night-copy); max-width: 230px; }
+.home-three .research-stat-icon { background: transparent; border: 1px solid var(--night-line); color: var(--accent); }
+.home-three .research-accreditations { border-color: var(--night-line); margin-top: 35px; padding-top: 30px; }
+.home-three .research-accreditations strong { font-size: 18px; color: var(--white); }
+.home-three .research-accreditations span { color: var(--night-copy); font-size: 12px; }
+.home-three .testimonials-section { background: var(--paper); }
+.home-three .testimonial-card { box-shadow: 0 10px 40px var(--shadow); border: 0; border-radius: 12px; }
+.home-three .contact-section { background: linear-gradient(90deg, var(--overlay), var(--dark)), var(--contact-background) center / cover; }
+.home-three .contact-form { border-radius: 12px; }
+.home-three .site-footer { background: var(--dark); color: var(--white); border-top: 1px solid var(--night-line); }
+.home-three .footer-logo-window { background: var(--surface); padding: 16px; border-radius: 12px; }
+.home-three .footer-tagline, .home-three .footer-links a, .home-three .footer-newsletter p, .home-three .footer-legal, .home-three .footer-newsletter input { color: var(--night-copy); }
+.home-three .footer-legal, .home-three .footer-newsletter form { border-color: var(--night-line); }
+@media(max-width: 1180px) { .home-three .site-header { min-height: 85px; } .home-three .services-inner { gap: 35px; } }
+@media(max-width: 920px) { .home-three .services-inner { grid-template-columns: 1fr; } .home-three .hero-section { min-height: 750px; } }
+@media(max-width: 700px) {
+  .home-three .site-header { top: 15px; width: calc(100% - 30px); padding: 12px 20px; min-height: 76px; }
+  .home-three .hero-section { min-height: 850px; padding: 360px 24px 90px; align-items: flex-end; background: linear-gradient(0deg,var(--dark) 1%,var(--overlay) 48%,var(--overlay-clear) 85%), var(--hero-image) 85% top / auto 100%; }
+  .home-three .hero-copy h1 { font-size: 43px; }
+  .home-three .hero-mantra { left: 24px; right: auto; top: 175px; bottom: auto; font-size: 20px; }
+  .home-three .purpose-section { padding: 65px 0; }
+  .home-three .purpose-food-image { height: 350px; border-radius: 100px 100px 12px 12px; }
+  .home-three .service-card { padding: 24px 19px; }
+  .home-three .research-inner { grid-template-columns: 1fr; }
+  .home-three .research-image { height: 290px; max-width: none; }
+  .home-three .research-stats { grid-template-columns: 1fr; }
+  .home-three .research-stat strong { font-size: 42px; }
+}

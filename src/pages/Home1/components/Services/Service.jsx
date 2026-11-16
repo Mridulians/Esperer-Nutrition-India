@@ -1,5 +1,6 @@
-import serviceBackground from "../../assets/bgforServices.png";
-import "./Service.css";
+import { FiUserCheck, FiClipboard, FiPlusCircle, FiHeart } from "react-icons/fi";
+import { FiArrowRight } from "react-icons/fi";
+import serviceBackground from "../../../../assets/bgforServices.png";
 
 const serviceItems = [
   {
@@ -25,43 +26,8 @@ const serviceItems = [
   },
 ];
 
-const ServiceIcon = ({ kind }) => {
-  const paths = {
-    consult: (
-      <>
-        <circle cx="12" cy="8" r="3.2" />
-        <path d="M5.5 19c.4-3.4 2.8-5.2 6.5-5.2s6.1 1.8 6.5 5.2" />
-        <path d="M18 6v4M16 8h4" />
-      </>
-    ),
-    meal: (
-      <>
-        <rect x="5.5" y="4.5" width="13" height="16" rx="2" />
-        <path d="M9 4.5v-1h6v1M8.5 10h7M8.5 14l2 2 4-4" />
-      </>
-    ),
-    symptom: (
-      <>
-        <rect x="5.5" y="4.5" width="13" height="16" rx="2" />
-        <path d="M9 4.5v-1h6v1M12 9v6M9 12h6M9 18h6" />
-      </>
-    ),
-    support: (
-      <>
-        <path d="M12 20s-7-4.1-7-9.1A3.8 3.8 0 0 1 12 8a3.8 3.8 0 0 1 7 2.9C19 15.9 12 20 12 20Z" />
-        <path d="M9.5 12h5M12 9.5v5" />
-      </>
-    ),
-  };
-
-  return (
-    <span className="service-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none">
-        {paths[kind]}
-      </svg>
-    </span>
-  );
-};
+const icons = { consult: FiUserCheck, meal: FiClipboard, symptom: FiPlusCircle, support: FiHeart };
+const ServiceIcon = ({ kind }) => { const Icon = icons[kind]; return <span className="service-icon" aria-hidden="true"><Icon /></span>; };
 
 const Service = () => {
   return (
@@ -84,7 +50,7 @@ const Service = () => {
             meet your needs at every stage of your journey.
           </p>
           <a className="services-link" href="#research">
-            Explore All Services <span aria-hidden="true">→</span>
+            Explore All Services <FiArrowRight aria-hidden="true" />
           </a>
         </div>
 

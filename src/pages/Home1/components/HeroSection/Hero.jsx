@@ -1,13 +1,13 @@
-import heroImage from "../../assets/HeroImg1.png";
-import "./Hero.css";
+import heroImage from "../../../../assets/HeroImg1.png";
 
-const Hero = () => {
+const Hero = ({ image = heroImage, children }) => {
   return (
     <section
       className="hero-section"
       aria-labelledby="hero-title"
-      style={{ "--hero-image": `url(${heroImage})` }}
+      style={{ "--hero-image": `url(${image})` }}
     >
+      <div className="hero-visual"><img src={image} alt="A moment of hope and compassionate nutrition care" fetchPriority="high" /></div>
       <div className="hero-copy">
         <p className="hero-eyebrow">Science / Nutrition / Better Tomorrows</p>
         <h1 id="hero-title">
@@ -39,13 +39,14 @@ const Hero = () => {
       >
         Better
         <br />
-        nutrition.
+        {" nutrition."}
         <br />
-        Brighter
+        {" Brighter"}
         <br />
-        tomorrows.
+        {" tomorrows."}
         <span aria-hidden="true" />
       </p>
+      {children}
     </section>
   );
 };

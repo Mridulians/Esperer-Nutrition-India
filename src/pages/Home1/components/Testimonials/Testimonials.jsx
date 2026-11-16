@@ -1,6 +1,6 @@
+import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { useEffect, useState } from "react";
-import testimonialBackground from "../../assets/TestimoniasImg.png";
-import "./Testimonials.css";
+import testimonialBackground from "../../../../assets/TestimoniasImg.png";
 
 const testimonials = [
   {
@@ -74,25 +74,13 @@ const testimonials = [
   },
 ];
 
-const ArrowIcon = ({ direction }) => (
-  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-    {direction === "left" ? (
-      <path d="m14.5 5-7 7 7 7" />
-    ) : (
-      <path d="m9.5 5 7 7-7 7" />
-    )}
-  </svg>
-);
+const ArrowIcon = ({ direction }) => direction === "left" ? <FiChevronLeft aria-hidden="true" /> : <FiChevronRight aria-hidden="true" />;
 
 const Testimonials = () => {
   const [visibleCount, setVisibleCount] = useState(3);
   const [page, setPage] = useState(0);
-  const [paused, setPaused] = useState(false);
-  const [motionOverride, setMotionOverride] = useState(false);
-  const [reducedMotion, setReducedMotion] = useState(false);
   const pageCount = Math.ceil(testimonials.length / visibleCount);
   const activePage = page % pageCount;
-  const isPlaying = !paused && (!reducedMotion || motionOverride);
 
   useEffect(() => {
     const updateVisibleCount = () => {
@@ -111,27 +99,12 @@ const Testimonials = () => {
   }, []);
 
   useEffect(() => {
-    const motionPreference = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
-    );
-    const updateMotionPreference = () =>
-      setReducedMotion(motionPreference.matches);
-
-    updateMotionPreference();
-    motionPreference.addEventListener("change", updateMotionPreference);
-    return () =>
-      motionPreference.removeEventListener("change", updateMotionPreference);
-  }, []);
-
-  useEffect(() => {
-    if (!isPlaying) return undefined;
-
     const timer = window.setInterval(() => {
       setPage((currentPage) => (currentPage + 1) % pageCount);
-    }, 2000);
+    }, 6500);
 
     return () => window.clearInterval(timer);
-  }, [isPlaying, pageCount]);
+  }, [pageCount]);
 
   const changePage = (offset) => {
     setPage((currentPage) => (currentPage + offset + pageCount) % pageCount);
@@ -223,29 +196,7 @@ const Testimonials = () => {
               />
             ))}
           </div>
-          <button
-            className="testimonial-pause"
-            type="button"
-            aria-label={isPlaying ? "Pause testimonials" : "Play testimonials"}
-            title={isPlaying ? "Pause testimonials" : "Play testimonials"}
-            onClick={() => {
-              if (isPlaying) {
-                setPaused(true);
-              } else {
-                setPaused(false);
-                setMotionOverride(true);
-              }
-            }}
-          >
-            {!isPlaying ? (
-              <span className="play-icon" aria-hidden="true" />
-            ) : (
-              <span className="pause-icon" aria-hidden="true">
-                <i />
-                <i />
-              </span>
-            )}
-          </button>
+
         </div>
       </div>
     </section>
