@@ -18,6 +18,11 @@
     12px/1.4 "DM Sans",
     sans-serif;
 }
+@media (max-width: 600px) {
+  .design-switcher a:not([aria-current]) > span:nth-child(2) { display: none; }
+  .design-switcher a > span:first-child { font-size: 12px; }
+  .design-switcher a { min-width: 35px; justify-content: center; }
+}
 .design-switcher-label {
   display: flex;
   gap: 8px;
@@ -31,6 +36,8 @@
 .design-switcher-options {
   display: flex;
   gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: thin;
 }
 .design-switcher a {
   display: flex;
@@ -55,7 +62,7 @@
   background: #143f3c;
   color: white;
 }
-@media (max-width: 700px) {
+@media (max-width: 1000px) {
   .design-switcher {
     gap: 0;
     padding: 6px;

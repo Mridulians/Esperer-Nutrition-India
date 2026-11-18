@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "check:content": "node scripts/verify-homepages.mjs",
+    "check:concepts": "node scripts/verify-concepts.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

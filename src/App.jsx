@@ -4,6 +4,8 @@ import Home1 from "./pages/Home1/Home1.jsx";
 import Home2 from "./pages/Home2/Home2.jsx";
 import Home3 from "./pages/Home3/Home3.jsx";
 import Home4 from "./pages/Home4/Home4.jsx";
+import Home5 from "./pages/Home5/Home5.jsx";
+import Home6 from "./pages/Home6/Home6.jsx";
 import "./App.css";
 
 const designs = [
@@ -11,11 +13,13 @@ const designs = [
   { name: "Organic", component: Home2 },
   { name: "Cinematic", component: Home3 },
   { name: "Signature", component: Home4 },
+  { name: "Continuum", component: Home5 },
+  { name: "Breakthrough", component: Home6 },
 ];
 function currentDesign() {
-  const path = window.location.pathname.match(/^\/home([1-4])\/?$/i);
+  const path = window.location.pathname.match(/^\/home([1-6])\/?$/i);
   const query = new URLSearchParams(window.location.search).get("design");
-  return Number(path?.[1] || (/^[1-4]$/.test(query) ? query : 1));
+  return Number(path?.[1] || (/^[1-6]$/.test(query) ? query : 1));
 }
 export default function App() {
   const [design, setDesign] = useState(currentDesign);
@@ -53,6 +57,7 @@ export default function App() {
                 href={`/home${index + 1}`}
                 onClick={(event) => navigate(event, index + 1)}
                 aria-current={design === index + 1 ? "page" : undefined}
+                aria-label={`${index + 1} ${item.name}`}
               >
                 <span>{index + 1}</span>
                 <span>{item.name}</span>
