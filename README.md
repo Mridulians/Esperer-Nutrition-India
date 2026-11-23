@@ -1,6 +1,6 @@
 # Esperer Nutrition — homepage design previews
 
-Six responsive React homepage treatments for client comparison:
+Seven responsive React homepage treatments for client comparison:
 
 | Route | Design | Theme file |
 | --- | --- | --- |
@@ -10,6 +10,7 @@ Six responsive React homepage treatments for client comparison:
 | `/home4` | Signature: split hero, sage and cream, floating research standards | `src/pages/Home4/Home4.css` |
 | `/home5` | Continuum: translucent turquoise ribbons and warm ivory | `src/pages/Home5/Home5.css` |
 | `/home6` | Breakthrough: diamond geometry, turquoise and lime | `src/pages/Home6/Home6.css` |
+| `/home7` | Immersive: expanding photography, scroll-driven scenes and light/dark transitions | `src/pages/Home7/Home7.css` |
 
 Use the bottom design selector to compare. Add `?present=1` to any route to hide the selector for presentation, e.g. `/home4?present=1`.
 
@@ -21,6 +22,7 @@ npm run dev
 npm run build
 npm run check:content
 npm run check:concepts
+npm run check:home7
 ```
 
 ## Content and styling
@@ -44,6 +46,14 @@ Each homepage stylesheet defines its colour and font variables at the top. Share
 Home4 moves the existing research standards into its floating hero strip; the content appears exactly once. The content check compares rendered copy across versions and verifies the common structure. This preview preserves the existing homepage copy, rather than replacing it with the separate wireframe copy.
 
 The contact and newsletter forms retain their existing email-client (`mailto:`) behaviour. Existing contact details, social destinations and legal placeholder links still need confirmation before production launch.
+
+## Home 7 — immersive direction
+
+Home 7 preserves the original seven groups: Header, Hero, Purpose, Services, Research, Testimonials and Contact/Footer. Its copy check verifies all 47 original heading/paragraph blocks and all nine testimonials. Home 1–6 are unchanged.
+
+The Alethia reference informs the large typography, expanding hero image, sticky scroll sequences, word reveals, image parallax and circular hover controls. This implementation uses original EN photography and a lightweight animated particle canvas; it does not reproduce Alethia's proprietary 3D assets. GSAP ScrollTrigger controls the scroll sequences and cleans up when switching designs. Animations run without toggles. Colours and typography are defined at the top of `Home7.css`; body text starts at 16px.
+
+The research photograph is generated concept imagery; provenance is in `src/assets/home7/README.md`. Contact and newsletter forms retain email-client behaviour, with required-field validation. Legal dialogs explicitly remain preview placeholders. For a clean client preview use `/home7?present=1`.
 
 ## Images
 

@@ -6,6 +6,7 @@ import Home3 from "./pages/Home3/Home3.jsx";
 import Home4 from "./pages/Home4/Home4.jsx";
 import Home5 from "./pages/Home5/Home5.jsx";
 import Home6 from "./pages/Home6/Home6.jsx";
+import Home7 from "./pages/Home7/Home7.jsx";
 import "./App.css";
 
 const designs = [
@@ -15,11 +16,12 @@ const designs = [
   { name: "Signature", component: Home4 },
   { name: "Continuum", component: Home5 },
   { name: "Breakthrough", component: Home6 },
+  { name: "Immersive", component: Home7 },
 ];
 function currentDesign() {
-  const path = window.location.pathname.match(/^\/home([1-6])\/?$/i);
+  const path = window.location.pathname.match(/^\/home([1-7])\/?$/i);
   const query = new URLSearchParams(window.location.search).get("design");
-  return Number(path?.[1] || (/^[1-6]$/.test(query) ? query : 1));
+  return Number(path?.[1] || (/^[1-7]$/.test(query) ? query : 1));
 }
 export default function App() {
   const [design, setDesign] = useState(currentDesign);
