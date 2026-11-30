@@ -1,74 +1,98 @@
-import { useEffect, useState } from "react";
-import { FiLayers, FiArrowUpRight } from "react-icons/fi";
-import Home1 from "./pages/Home1/Home1.jsx";
-import Home2 from "./pages/Home2/Home2.jsx";
-import Home3 from "./pages/Home3/Home3.jsx";
-import Home4 from "./pages/Home4/Home4.jsx";
-import Home5 from "./pages/Home5/Home5.jsx";
-import Home6 from "./pages/Home6/Home6.jsx";
-import Home7 from "./pages/Home7/Home7.jsx";
-import "./App.css";
+import { useEffect, useRef, useState } from "react";
+import Header from "./components/layout/Header";
+import Footer from "./components/layout/Footer";
+import PageSection from "./components/content/PageSection";
+import { pages, pageForPath, findNode, hasClass, textOf } from "./content/site";
+import useSiteMotion from "./hooks/useSiteMotion";
+import useInnerMotion from "./hooks/useInnerMotion";
+import "./styles/site.css";
+import "./styles/homepage.css";
+import "./styles/inner-pages.css";
 
-const designs = [
-  { name: "Original", component: Home1 },
-  { name: "Organic", component: Home2 },
-  { name: "Cinematic", component: Home3 },
-  { name: "Signature", component: Home4 },
-  { name: "Continuum", component: Home5 },
-  { name: "Breakthrough", component: Home6 },
-  { name: "Immersive", component: Home7 },
-];
-function currentDesign() {
-  const path = window.location.pathname.match(/^\/home([1-7])\/?$/i);
-  const query = new URLSearchParams(window.location.search).get("design");
-  return Number(path?.[1] || (/^[1-7]$/.test(query) ? query : 1));
+export function SitePage({ pageKey }) {
+  const root = useRef(null);
+  const page = pages[pageKey];
+  useSiteMotion(root);
+  useInnerMotion(root, pageKey);
+  useEffect(() => {
+    document.documentElement.lang = "en-IN";
+    const heading = findNode(page.sections[0], (n) => hasClass(n, "headline"));
+    document.title =
+      (heading ? textOf(heading) + " | " : "") + "Esperer Nutrition";
+    const timer = setTimeout(() => {
+      if (location.hash)
+        document
+          .getElementById(decodeURIComponent(location.hash.slice(1)))
+          ?.scrollIntoView();
+    }, 400);
+    return () => clearTimeout(timer);
+  }, [page]);
+  return (
+    <div className={"en-site page-" + pageKey} ref={root}>
+      <div className="en-page-progress" aria-hidden="true" />
+      <a className="skip-link" href="#main-content">
+        Skip to content
+      </a>
+      <Header />
+      <main id="main-content" tabIndex={-1}>
+        {page.sections.map((section, index) => (
+          <PageSection
+            key={section.id}
+            node={section}
+            index={index}
+            pageKey={pageKey}
+          />
+        ))}
+      </main>
+      <Footer />
+    </div>
+  );
 }
 export default function App() {
-  const [design, setDesign] = useState(currentDesign);
+  const [path, setPath] = useState(() => window.location.pathname);
   useEffect(() => {
-    const sync = () => setDesign(currentDesign());
-    window.addEventListener("popstate", sync);
-    return () => window.removeEventListener("popstate", sync);
+    const pop = () => setPath(window.location.pathname);
+    window.addEventListener("popstate", pop);
+    const navigate = (event) => {
+      const a = event.target.closest("a[href]");
+      if (
+        !a ||
+        event.defaultPrevented ||
+        event.button !== 0 ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.shiftKey ||
+        event.altKey ||
+        a.target ||
+        a.download
+      )
+        return;
+      const url = new URL(a.href, location.href);
+      if (url.origin !== location.origin || !pageForPath(url.pathname)) return;
+      event.preventDefault();
+      const changed = url.pathname !== location.pathname;
+      history.pushState({}, "", url.pathname + url.search + url.hash);
+      setPath(url.pathname);
+      if (changed) window.scrollTo({ top: 0, behavior: "instant" });
+      else if (url.hash)
+        document
+          .getElementById(decodeURIComponent(url.hash.slice(1)))
+          ?.scrollIntoView({ behavior: "smooth" });
+      else window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+    document.addEventListener("click", navigate);
+    return () => {
+      window.removeEventListener("popstate", pop);
+      document.removeEventListener("click", navigate);
+    };
   }, []);
-  useEffect(() => {
-    document.title = `Esperer Nutrition — ${designs[design - 1].name}`;
-  }, [design]);
-  const Page = designs[design - 1].component;
-  const presentation =
-    new URLSearchParams(window.location.search).get("present") === "1";
-  function navigate(event, number) {
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
-      return;
-    event.preventDefault();
-    window.history.pushState({}, "", `/home${number}`);
-    setDesign(number);
-    window.scrollTo({ top: 0, behavior: "instant" });
-  }
-  return (
-    <>
-      <Page key={design} />
-      {!presentation && (
-        <nav className="design-switcher" aria-label="Homepage design previews">
-          <span className="design-switcher-label">
-            <FiLayers aria-hidden="true" /> Design preview
-          </span>
-          <div className="design-switcher-options">
-            {designs.map((item, index) => (
-              <a
-                key={item.name}
-                href={`/home${index + 1}`}
-                onClick={(event) => navigate(event, index + 1)}
-                aria-current={design === index + 1 ? "page" : undefined}
-                aria-label={`${index + 1} ${item.name}`}
-              >
-                <span>{index + 1}</span>
-                <span>{item.name}</span>
-                {design === index + 1 && <FiArrowUpRight aria-hidden="true" />}
-              </a>
-            ))}
-          </div>
-        </nav>
-      )}
-    </>
+  const key = pageForPath(path);
+  return key ? (
+    <SitePage key={key} pageKey={key} />
+  ) : (
+    <div className="not-found">
+      <h1>Page not found</h1>
+      <a href="/">Esperer Nutrition</a>
+    </div>
   );
 }

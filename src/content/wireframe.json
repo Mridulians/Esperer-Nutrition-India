@@ -1,0 +1,3098 @@
+{
+  "sourceSha256": "435c694ac2d349e459be4b7b69e4f8dd797641b31d512c618a9612c4ff27c26b",
+  "pages": {
+    "home": {
+      "route": "/",
+      "sections": [
+        {
+          "tag": "div",
+          "class": "slider",
+          "children": [
+            {
+              "tag": "div",
+              "class": "slide-track",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "slide active",
+                  "image": "img-hero-hug",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "slide-caption",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "eyebrow",
+                          "children": [
+                            "Esperer Nutrition"
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "headline lg",
+                          "children": [
+                            "A Breakthrough in Cancer Nutrition"
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "subhead",
+                          "children": [
+                            "The world's first condition- and stage-specific nutrition therapy for cancer."
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "class": "btn",
+                          "children": [
+                            "Explore EON Therapy"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "slide",
+                  "image": "img-home-care",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "slide-caption",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "eyebrow",
+                          "children": [
+                            "Nutra-IQ"
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "headline lg",
+                          "children": [
+                            "The Future of Nutrition Assessment Is Here"
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "subhead",
+                          "children": [
+                            "The world's first AI-powered nutrition assessment protocol — a category no one else has built."
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "class": "btn",
+                          "children": [
+                            "Explore Nutra-IQ"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "slide",
+                  "image": "img-joy-wave",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "slide-caption",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "eyebrow",
+                          "children": [
+                            "The DINI Axis"
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "headline lg",
+                          "children": [
+                            "One Discovery Behind Every Breakthrough"
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "subhead",
+                          "children": [
+                            "A patented scientific framework connecting nutrition to the body's gut, brain, and immune response."
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "class": "btn",
+                          "children": [
+                            "Our Philosophy"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "class": "slide-arrow prev",
+              "children": [
+                "‹"
+              ]
+            },
+            {
+              "tag": "button",
+              "class": "slide-arrow next",
+              "children": [
+                "›"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "dots-row",
+              "children": [
+                {
+                  "tag": "span",
+                  "class": "on",
+                  "children": []
+                },
+                {
+                  "tag": "span",
+                  "children": []
+                },
+                {
+                  "tag": "span",
+                  "children": []
+                }
+              ]
+            }
+          ],
+          "id": "hero"
+        },
+        {
+          "tag": "div",
+          "class": "group-band",
+          "children": [
+            {
+              "tag": "div",
+              "class": "group-inner",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "tag",
+                      "children": [
+                        "Esperer Group"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Esperer Nutrition operates as part of Esperer Group's broader mission in the oncology space — combining clinical research, technology, and healthcare delivery to support patients through every stage of the cancer journey."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "a",
+                  "class": "btn btn-secondary on-dark",
+                  "children": [
+                    "About the Group"
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "esperer-group"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "Trusted, By The Numbers"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "statrow",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "stat",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "num",
+                      "children": [
+                        "2019"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "desc",
+                      "children": [
+                        "Research-led, from India to the world"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "stat",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "num",
+                      "children": [
+                        "14+"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "desc",
+                      "children": [
+                        "Countries — India, Middle East, Europe, Southeast Asia, Africa & Latin America"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "stat",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "num",
+                      "children": [
+                        "5+"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "desc",
+                      "children": [
+                        "Global patents in clinical & allied nutrition research"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "stat",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "num",
+                      "children": [
+                        "ICMR"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "desc",
+                      "children": [
+                        "Backed — cancer nutrition innovation"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "stat",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "num",
+                      "children": [
+                        "ESPEN"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "desc",
+                      "children": [
+                        "/ ASPEN aligned"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "stat",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "num",
+                      "children": [
+                        "GMP"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "desc",
+                      "children": [
+                        "USFDA-affirmed, WHO-GMP manufacturing"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "numbers"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "Built on Research, Proven in Practice"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "headline md",
+              "children": [
+                "Two Sciences. One Mission: A Body Ready to Fight."
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "grid2",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "ph ph-tint",
+                      "image": "img-child-iv",
+                      "children": []
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "h4",
+                          "children": [
+                            "EON Therapy"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "children": [
+                            "World's first condition-specific nutrition therapy for cancer-induced malnutrition & CAS. Phase-specific: Invigour → Nourish → Protect → Recover."
+                          ]
+                        },
+                        {
+                          "tag": "span",
+                          "class": "link",
+                          "children": [
+                            "Learn more"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "ph ph-tint",
+                      "image": "img-home-care",
+                      "children": []
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "h4",
+                          "children": [
+                            "Nutra-IQ"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "children": [
+                            "AI-powered nutrition assessment protocol, correcting the blind spots manual tools miss."
+                          ]
+                        },
+                        {
+                          "tag": "span",
+                          "class": "link",
+                          "children": [
+                            "Learn more"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "two-sciences"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "The Thinking Behind the Science"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "grid2",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "DINI Axis"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Our patented scientific framework — content direction pending."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "EIOMS"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Our knowledge partner in oncology and metabolic-science research."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "thinking"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "The Case for Nutrition as Treatment"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "headline",
+              "children": [
+                "Why Nutrition Cannot Be an Afterthought"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "subhead",
+              "children": [
+                "Malnutrition isn't a side effect of serious illness. It's an active driver of poorer outcomes — and it's treated as an afterthought far too often."
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "grid3",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "A Problem Hiding in Plain Sight"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Affects an estimated 30–50% of hospitalized patients; 20–70% of cancer patients depending on type and stage, reaching 51% in pancreatic cancer."
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "footref",
+                      "children": [
+                        "Source: WHO/Europe 2024; BMC Cancer 2025"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Not Just a Symptom — a Driver"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "10–20% of cancer deaths are attributed to malnutrition itself. Malnourished patients are nearly twice as likely to have chemo dose reduced (67% vs 35%)."
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "footref",
+                      "children": [
+                        "Source: memo 2021; ScienceDirect"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Still Treated as an Afterthought"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Assessment remains manual, subjective, single-point-in-time. This is the exact gap EON Therapy and Nutra-IQ were built to close."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "a",
+                  "class": "btn ghost",
+                  "children": [
+                    "Explore EON Therapy"
+                  ]
+                },
+                {
+                  "tag": "a",
+                  "class": "btn ghost",
+                  "children": [
+                    "Explore Nutra-IQ"
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "nutrition-treatment"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "Why Clinicians Take This Seriously"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "headline md",
+              "children": [
+                "Built to the Standard Healthcare Professionals Hold Nutrition To"
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "Esperer Nutrition isn't positioned as a consumer supplement brand. It's developed and evaluated the way clinical nutrition interventions are — against guidelines, in studies, with published results."
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "grid3",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Aligned With International Guidelines"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "EON Therapy's design follows ESPEN and ASPEN principles, both of which call for phase-specific, individualized nutrition support in cancer care."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Studied, Not Just Formulated"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "In a clinical study, patients on EON Therapy reached well-nourished status significantly faster than standard care, with measurable improvements in weight, function, and quality of life — no serious adverse events reported."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "A Real Publication Record"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "4 published studies underpin the platform — visible in full on our Evidence & Published Research page, not just referenced in passing."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Clinical Advisory"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "children": [
+                    "Named clinical advisors, partner hospital or institution affiliations, and physician endorsements — content direction pending."
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "clinical-standards"
+        },
+        {
+          "tag": "div",
+          "class": "cta-photo",
+          "image": "img-joy-wave",
+          "children": [
+            {
+              "tag": "div",
+              "class": "cta-photo-overlay",
+              "children": []
+            },
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "Two Ways to Reach Us"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "headline md",
+              "children": [
+                "Whether You're Evaluating a Partnership or Looking for Care"
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "eyebrow",
+                      "children": [
+                        "For Partners & Institutions"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Distribution, licensing, joint research, or joint ventures — if you're evaluating Esperer as a partner, start here."
+                      ]
+                    },
+                    {
+                      "tag": "a",
+                      "class": "btn",
+                      "href": "/contact",
+                      "children": [
+                        "Partner With Us"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "eyebrow",
+                      "children": [
+                        "For Clinicians & Patients"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Whether you're a healthcare professional, a patient, or a caregiver — get a direct line to the people who built this."
+                      ]
+                    },
+                    {
+                      "tag": "a",
+                      "class": "btn",
+                      "href": "/contact",
+                      "children": [
+                        "Talk to Our Clinical Team"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "reach-us"
+        }
+      ]
+    },
+    "about": {
+      "route": "/about",
+      "sections": [
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Part of Esperer Group · Clinical & Medical Nutrition"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "headline lg",
+                  "children": [
+                    "A Clinical Nutrition Organization, Built on Research"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "subhead",
+                  "children": [
+                    "Esperer Nutrition is a specialized medical nutrition organization focused on evidence-based clinical nutrition therapy for critical illnesses."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "image": "img-joy-wave",
+              "children": []
+            }
+          ],
+          "id": "about-intro"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "Esperer Nutrition complements mainstream medical treatment with scientifically validated nutrition solutions — designed to enhance outcomes, improve quality of life, and restore patient resilience. Grounded in real-time clinical validation, not assumption."
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "grid4",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Condition & stage-specific nutrition (EON Therapy)"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "children": [
+                        "AI-powered nutrition assessment (Nutra-IQ)"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Site-specific nutrition"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Clinical cancer aesthetic nutrition"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "organization"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "grid2",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "eyebrow",
+                      "children": [
+                        "Our Mission"
+                      ]
+                    },
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Nourishing the Body's Ability to Heal"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "We believe nutrition should do more than sustain the body — it should actively support it through some of life's hardest medical journeys."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Nutrition That Fights Alongside You"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Cancer treatment asks a lot of the body. We build the nutrition science that helps it keep up — before, through, and long after treatment."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "mission"
+        },
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "At a Glance"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "headline md",
+                  "children": [
+                    "Fast Facts, Fully Backed"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "body-copy",
+                  "children": [
+                    "The world's first phase-specific cancer nutrition therapy — built on international clinical guidelines, validated through real-world research, reaching patients across continents."
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "class": "link",
+                  "children": [
+                    "See the full picture"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "image": "img-child-iv",
+              "children": []
+            }
+          ],
+          "id": "at-a-glance"
+        },
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Our Science"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "body-copy",
+                  "children": [
+                    "EON Therapy isn't a supplement — it's a phase-specific molecular nutrition strategy, built on the same foundation as the DINI Axis."
+                  ]
+                },
+                {
+                  "tag": "a",
+                  "class": "btn ghost",
+                  "children": [
+                    "Explore EON Therapy"
+                  ]
+                },
+                {
+                  "tag": "a",
+                  "class": "btn ghost",
+                  "children": [
+                    "Discover DINI Axis"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "image": "img-home-care",
+              "children": []
+            }
+          ],
+          "id": "our-science"
+        },
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Our Story"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "headline md",
+                  "children": [
+                    "How We Started"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "body-copy",
+                  "children": [
+                    "Cancer treatment has advanced enormously — yet patients were still losing more than the disease itself. Esperer was founded to close that gap."
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "class": "link",
+                  "children": [
+                    "Read our founding story"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "image": "img-joy-wave",
+              "children": []
+            }
+          ],
+          "id": "our-story"
+        },
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Our Founder"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "body-copy",
+                  "children": [
+                    "Led by a cancer researcher, not a marketer. Founded by Dr. Raktim Chattopadhyay — scientist behind the DINI Axis, at the intersection of oncology, molecular nutrition and healthcare technology."
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "class": "link",
+                  "children": [
+                    "Meet Dr. Raktim Chattopadhyay"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "children": []
+            }
+          ],
+          "id": "our-founder"
+        },
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Global Presence"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "body-copy",
+                  "children": [
+                    "From India to the Middle East, Europe, Southeast Asia, Africa and Latin America — EON Therapy is registered and available across 14+ countries, including some of the world's most tightly regulated healthcare markets."
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "class": "link",
+                  "children": [
+                    "View our global presence"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "children": []
+            }
+          ],
+          "id": "global-presence"
+        },
+        {
+          "tag": "div",
+          "class": "cta-photo",
+          "image": "img-home-care",
+          "children": [
+            {
+              "tag": "div",
+              "class": "cta-photo-overlay",
+              "children": []
+            },
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "First Thing, Not the Last Thing"
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "Nutrition shouldn't be the last thing anyone thinks about in a cancer treatment plan. It should be part of the first conversation."
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "btn",
+              "children": [
+                "Talk to Our Clinical Team"
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "btn ghost",
+              "children": [
+                "Explore EON Therapy"
+              ]
+            }
+          ],
+          "id": "first-conversation"
+        }
+      ]
+    },
+    "eon": {
+      "route": "/eon-therapy",
+      "sections": [
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Esperer's Flagship Oncology Nutrition Platform"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "headline lg",
+                  "children": [
+                    "EON Therapy"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "subhead",
+                  "children": [
+                    "The world's first condition-specific nutrition therapy to manage cancer and cancer-treatment-induced malnutrition & Cachexia Anorexia Syndrome (CAS)."
+                  ]
+                },
+                {
+                  "tag": "a",
+                  "class": "btn",
+                  "children": [
+                    "Talk to an HCP"
+                  ]
+                },
+                {
+                  "tag": "a",
+                  "class": "btn ghost",
+                  "children": [
+                    "Download the Monograph"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "image": "img-child-iv",
+              "children": []
+            }
+          ],
+          "id": "eon-intro"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "A Structural Limitation in Oncology Care"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "headline md",
+              "children": [
+                "When the Body Can't Keep Up With Its Own Treatment"
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "Dose reductions, delays and dropouts are common — treatment-related metabolic decline is a major driver. Cancer therapy fails not only because of the tumour, but because the body cannot sustain treatment."
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "statrow",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "stat",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "num",
+                      "children": [
+                        "80%"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "desc",
+                      "children": [
+                        "of cancer patients are malnourished, at the upper estimate"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "stat",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "num",
+                      "children": [
+                        "20–70%"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "desc",
+                      "children": [
+                        "malnutrition prevalence, by cancer type and stage ",
+                        {
+                          "tag": "span",
+                          "class": "footref",
+                          "children": [
+                            "BMC Cancer, 2025"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "stat",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "num",
+                      "children": [
+                        "10–20%"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "desc",
+                      "children": [
+                        "of cancer deaths attributed to malnutrition itself"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "clinical-challenge"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "The Science Behind EON Therapy"
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "Not a single product — a framework built around one idea: what a patient's body needs changes depending on where they are in the cancer journey. The right nutrients, in the right quantity and quality, at the right stage."
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                {
+                  "tag": "strong",
+                  "children": [
+                    "Why nutrition needs to be more than \"supportive care\":"
+                  ]
+                },
+                " tumors reprogram how they generate energy, pulling glucose and amino acids while pushing the body into inflammation and nutrient depletion. EON Therapy treats this as a metabolic battlefield, not a side effect."
+              ]
+            }
+          ],
+          "id": "eon-science"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "What Makes EON Therapy Different"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "grid3",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Targets tumor fuel sources"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Shifts energy sourcing away from the glycolytic pathway tumors exploit, pre-treatment."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Built on biosensitivity"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Designed around biological pathways — inflammation, gut microbiome, immune receptors, oxidative stress — not just absorption."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Mapped to treatment stage"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Structured as three connected phases, each engineered for that stage's metabolic demands."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "eon-difference"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "Right Nutrients. Right Time. Every Time."
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "headline md",
+              "children": [
+                "The Three-Phase System"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "grid3",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "ph ph-tint",
+                      "image": "img-child-iv",
+                      "children": []
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "eyebrow",
+                          "children": [
+                            "Phase 1 · Before Treatment"
+                          ]
+                        },
+                        {
+                          "tag": "h4",
+                          "children": [
+                            "Prepare the body"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "children": [
+                            "Built around MCTs plus immune-priming nutrients to support gut integrity ahead of treatment."
+                          ]
+                        },
+                        {
+                          "tag": "span",
+                          "class": "link",
+                          "children": [
+                            "Explore Es-Fortitude Nourish"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "ph ph-tint",
+                      "image": "img-home-care",
+                      "children": []
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "eyebrow",
+                          "children": [
+                            "Phase 2 · During Treatment"
+                          ]
+                        },
+                        {
+                          "tag": "h4",
+                          "children": [
+                            "Support the body"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "children": [
+                            "Nano-curcumin, multi-strain probiotics and glutamine to calm inflammation and protect the gut lining."
+                          ]
+                        },
+                        {
+                          "tag": "span",
+                          "class": "link",
+                          "children": [
+                            "Explore Es-Fortitude Protect"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "ph ph-tint",
+                      "image": "img-joy-wave",
+                      "children": []
+                    },
+                    {
+                      "tag": "div",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "eyebrow",
+                          "children": [
+                            "Phase 3 · After Treatment"
+                          ]
+                        },
+                        {
+                          "tag": "h4",
+                          "children": [
+                            "Rebuild strength"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "children": [
+                            "Antioxidant blend, immune-supportive nutrients and high-quality protein to counter oxidative stress and muscle loss."
+                          ]
+                        },
+                        {
+                          "tag": "span",
+                          "class": "link",
+                          "children": [
+                            "Explore Es-Fortitude Recover"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Foundational Support · Any Stage"
+                  ]
+                },
+                {
+                  "tag": "h4",
+                  "children": [
+                    "Es-Invigour"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "children": [
+                    "Complete, easily digestible formula for disease-related malnutrition and appetite loss — usable alone or alongside any phase."
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "class": "link",
+                  "children": [
+                    "Explore Es-Invigour"
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "phases"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "Scientific, Clinical & Quality Credibility"
+              ]
+            },
+            {
+              "tag": "ul",
+              "class": "body-copy",
+              "children": [
+                {
+                  "tag": "li",
+                  "children": [
+                    "Aligned with ESPEN & ASPEN principles"
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    "USFDA-affirmed, WHO-GMP manufacturing facilities"
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    "Real-world oncology usage since 2018"
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    "Supported by 3 Phase IV clinical evaluations"
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    "100% natural, GRAS-approved ingredients; low glycaemic load; minimised drug-nutrient interactions"
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "quality"
+        },
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Clinical Evidence"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "body-copy",
+                  "children": [
+                    "Design follows ESPEN and ASPEN guidelines. In a clinical study, patients on EON Therapy reached well-nourished status significantly faster, with measurable weight and functional improvement and higher quality-of-life scores — a strong safety profile."
+                  ]
+                },
+                {
+                  "tag": "span",
+                  "class": "link",
+                  "children": [
+                    "View the full clinical data"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Published Research"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "children": [
+                        "[Paper 1 Title] — [Authors], [Journal], [Year]",
+                        {
+                          "tag": "br",
+                          "children": []
+                        },
+                        {
+                          "tag": "span",
+                          "class": "link",
+                          "children": [
+                            "Read the paper"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "footref",
+                  "children": [
+                    "Repeats for 4 papers. Summarized in the site footer as \"4 Published Studies.\""
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "clinical-evidence"
+        },
+        {
+          "tag": "div",
+          "class": "cta-photo",
+          "image": "img-joy-wave",
+          "children": [
+            {
+              "tag": "div",
+              "class": "cta-photo-overlay",
+              "children": []
+            },
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "First Thing, Not the Last Thing"
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "Nutrition isn't the last thing to think about in a cancer treatment plan. It should be part of the first conversation."
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "btn",
+              "children": [
+                "Talk to Our Clinical Team — 1800 890 2671"
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "btn ghost",
+              "children": [
+                "Explore All Products"
+              ]
+            }
+          ],
+          "id": "eon-contact"
+        }
+      ]
+    },
+    "nutraiq": {
+      "route": "/nutra-iq",
+      "sections": [
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "img",
+                  "alt": "Nutra-IQ logo",
+                  "asset": "nutra-iq.png",
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Esperer's Nutrition Assessment Protocol"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "headline lg",
+                  "children": [
+                    "Nutra-IQ"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "subhead",
+                  "children": [
+                    "The world's first AI-powered nutrition assessment platform — globally patented, flagging nutritional risk before it becomes malnutrition and guiding precise, individualized intervention early."
+                  ]
+                },
+                {
+                  "tag": "a",
+                  "class": "btn",
+                  "children": [
+                    "Register Interest"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "image": "img-home-care",
+              "children": []
+            }
+          ],
+          "id": "nutra-intro"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "The Problem"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "headline md",
+              "children": [
+                "By the Time Malnutrition Is Obvious, the Window to Prevent It Has Often Closed"
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "Malnutrition remains under-recognized and under-treated. It's identified only once visible signs — weight loss, weakness, low appetite — are present. Nutra-IQ shifts that timeline earlier."
+              ]
+            }
+          ],
+          "id": "problem"
+        },
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Insight Before Impact"
+                  ]
+                },
+                {
+                  "tag": "h4",
+                  "children": [
+                    "Accurate Assessment. Early Warning. Precise Intervention."
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "body-copy",
+                  "children": [
+                    "An AI-enabled platform delivering individualized nutritional assessment and customized interventions — a new category, not an incremental screening tool."
+                  ]
+                },
+                {
+                  "tag": "a",
+                  "class": "btn ghost",
+                  "children": [
+                    "Register Your Interest"
+                  ]
+                },
+                {
+                  "tag": "a",
+                  "class": "btn ghost",
+                  "children": [
+                    "Bring Nutra-IQ to Your Hospital"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "children": []
+            }
+          ],
+          "id": "insight"
+        },
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Why It Matters for Healthcare"
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "class": "body-copy",
+                  "children": [
+                    {
+                      "tag": "li",
+                      "children": [
+                        "Surfaces risk before visible clinical signs"
+                      ]
+                    },
+                    {
+                      "tag": "li",
+                      "children": [
+                        "Accurate, individualized — not a generic screen"
+                      ]
+                    },
+                    {
+                      "tag": "li",
+                      "children": [
+                        "Customized intervention plan per risk profile"
+                      ]
+                    },
+                    {
+                      "tag": "li",
+                      "children": [
+                        "Built for repeat use across the care journey"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Why It Matters for Patients"
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "class": "body-copy",
+                  "children": [
+                    {
+                      "tag": "li",
+                      "children": [
+                        "Risk caught before it becomes a problem"
+                      ]
+                    },
+                    {
+                      "tag": "li",
+                      "children": [
+                        "Precautionary approach — act early"
+                      ]
+                    },
+                    {
+                      "tag": "li",
+                      "children": [
+                        "Intervention plan built around your profile"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "benefits"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "Grounded in Recognized Clinical Standards"
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "Aligned with ESPEN clinical nutrition guidance and the GLIM diagnostic framework, plus population-appropriate dietary guidance such as the ICMR-NIN Dietary Guidelines for India."
+              ]
+            }
+          ],
+          "id": "standards"
+        },
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "h4",
+                  "children": [
+                    "Healthcare Professionals & Care Teams"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "children": [
+                    "A faster, more consistent way to assess and act on nutritional risk, without added manual workload."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "h4",
+                  "children": [
+                    "Health Systems"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "children": [
+                    "Standardized, repeatable nutritional risk assessment, at scale."
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "audiences"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "a",
+              "class": "btn",
+              "children": [
+                "Register Your Interest"
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "btn ghost",
+              "children": [
+                "Bring Nutra-IQ to Your Hospital"
+              ]
+            }
+          ],
+          "id": "interest-cta"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "Register Interest"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "formbox",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "field",
+                  "children": [
+                    {
+                      "tag": "label",
+                      "children": [
+                        "Full Name *"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "input",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "field",
+                  "children": [
+                    {
+                      "tag": "label",
+                      "children": [
+                        "Email *"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "input",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "field",
+                  "children": [
+                    {
+                      "tag": "label",
+                      "children": [
+                        "Phone Number (optional)"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "input",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "field",
+                  "children": [
+                    {
+                      "tag": "label",
+                      "children": [
+                        "I am a... *"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "input select",
+                      "children": [
+                        "Patient / Caregiver / Healthcare Professional / Just Exploring"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "field",
+                  "children": [
+                    {
+                      "tag": "label",
+                      "children": [
+                        "Country *"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "input select",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "checkline",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "box",
+                      "children": []
+                    },
+                    {
+                      "tag": "span",
+                      "children": [
+                        "\"I agree to be contacted by Esperer Nutrition.\" (unchecked by default)"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "a",
+                  "class": "btn",
+                  "children": [
+                    "Notify Me"
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "register-interest"
+        }
+      ]
+    },
+    "dini": {
+      "route": "/dini-axis",
+      "sections": [
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Esperer's Scientific Foundation"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "headline lg",
+                  "children": [
+                    "The DINI Axis"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "subhead",
+                  "children": [
+                    "A patented scientific framework that decodes how nutrition interacts with the body's core control systems — the brain, the immune system, and the inflammatory response, all connected through the gut."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "image": "img-hero-hug",
+              "children": []
+            }
+          ],
+          "id": "dini-intro"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "The Idea"
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "Care for serious illness remains fragmented — clinicians wait for weakness, weight loss, appetite collapse. The DINI Axis is Esperer's patented framework for understanding nutrition as a set of biological signals that actively shape how the body responds to disease and treatment."
+              ]
+            }
+          ],
+          "id": "idea"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "Where Signals Meet Science"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "headline md",
+              "children": [
+                "How It Works"
+              ]
+            },
+            {
+              "tag": "ul",
+              "class": "body-copy",
+              "children": [
+                {
+                  "tag": "li",
+                  "children": [
+                    "Activating protective pathways such as Nrf2 — redox balance and cellular defense"
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    "Modulating inflammatory drivers such as NF-κB"
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    "Leveraging gut-derived metabolites to connect gut, brain and immune system"
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "how-it-works"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "From Hypothesis to Applied Science"
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "The \"why\" behind Esperer's approach to condition-specific nutrition — the research lens underpinning EON Therapy (phase-specific molecular nutrition) and Nutra-IQ (a systems-level view informing multi-domain patient data)."
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "btn ghost",
+              "children": [
+                "Explore EON Therapy"
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "btn ghost",
+              "children": [
+                "Explore Nutra-IQ"
+              ]
+            }
+          ],
+          "id": "applied-science"
+        },
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Led by Research"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "body-copy",
+                  "children": [
+                    "Developed by Dr. Raktim Chattopadhyay, a researcher at the intersection of oncology, nutrition and translational science, and founder of Esperer Nutrition."
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    "\"[Quote from Dr. Chattopadhyay — pending]\""
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "children": []
+            }
+          ],
+          "id": "led-by-research"
+        },
+        {
+          "tag": "div",
+          "class": "cta-photo",
+          "image": "img-home-care",
+          "children": [
+            {
+              "tag": "div",
+              "class": "cta-photo-overlay",
+              "children": []
+            },
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "The Thinking Behind the Therapy"
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "The DINI Axis isn't just research sitting in a paper — it's the thinking behind how EON Therapy is built, phase by phase."
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "btn",
+              "children": [
+                "Explore EON Therapy"
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "btn ghost",
+              "children": [
+                "Talk to Our Clinical Team"
+              ]
+            }
+          ],
+          "id": "thinking-behind-therapy"
+        }
+      ]
+    },
+    "endc": {
+      "route": "/eioms",
+      "sections": [
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "eyebrow",
+                  "children": [
+                    "Esperer's Knowledge Partner"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "headline lg",
+                  "children": [
+                    "EIOMS — Esperer Institute of Oncology & Metabolic Sciences"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "subhead",
+                  "children": [
+                    "An independent institute of oncology and metabolic-science research that Esperer partners with to keep every therapy grounded in peer-reviewed science."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "img",
+                  "alt": "EIOMS logo",
+                  "asset": "eioms.png",
+                  "children": []
+                }
+              ]
+            }
+          ],
+          "id": "eioms-intro"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "Who EIOMS Is"
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "EIOMS is an independent research institute focused on oncology and metabolic science — the knowledge partner behind Esperer's clinical rigor. Rather than an in-house lab, EIOMS operates at arm's length: its researchers validate the biological reasoning behind frameworks like the DINI Axis, review the clinical evidence underpinning EON Therapy, and stress-test the science informing Nutra-IQ's assessment models."
+              ]
+            },
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "The partnership exists so that Esperer's products are shaped by independent scientific scrutiny, not internal conviction alone — a second, external check on the biology before it becomes a formula."
+              ]
+            }
+          ],
+          "id": "who-eioms-is"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "eyebrow",
+              "children": [
+                "Where the Partnership Focuses"
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "grid4",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Oncology Research"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Advancing the clinical understanding of cancer-related metabolic decline."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Metabolic Science"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Investigating the inflammation and gut-immune pathways that inform Esperer's frameworks."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Independent Review"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "External scientific scrutiny of Esperer's clinical claims and formulations."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "children": [
+                        "Applied Translation"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "children": [
+                        "Helping translate emerging research into real-world nutrition protocols."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "partnership-focus"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "a",
+              "class": "btn",
+              "children": [
+                "Learn About the Partnership"
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "btn ghost",
+              "children": [
+                "Talk to Our Team"
+              ]
+            }
+          ],
+          "id": "partnership-contact"
+        }
+      ]
+    },
+    "contact": {
+      "route": "/contact",
+      "sections": [
+        {
+          "tag": "div",
+          "class": "section grid2",
+          "children": [
+            {
+              "tag": "div",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "headline lg",
+                  "children": [
+                    "Get in Touch"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "subhead",
+                  "children": [
+                    "Whether you're a healthcare professional, a patient, or a potential partner — we'd like to hear from you."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "ph",
+              "image": "img-joy-wave",
+              "children": []
+            }
+          ],
+          "id": "contact-intro"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "div",
+              "class": "routecards",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    "I'm a Healthcare Professional"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    "I'm a Patient or Caregiver"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    "I'm Interested in a Partnership"
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "card",
+                  "children": [
+                    "General Enquiry"
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "enquiry-type"
+        },
+        {
+          "tag": "div",
+          "class": "section grid3",
+          "children": [
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "h4",
+                  "children": [
+                    "Corporate Office — India"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "children": [
+                    "4BA, 4th Floor, Gundecha Onclave, Sakinaka, Andheri East, Mumbai 400072, India",
+                    {
+                      "tag": "br",
+                      "children": []
+                    },
+                    "Phone: +91 022-28505223"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "h4",
+                  "children": [
+                    "Distribution Office — India"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "children": [
+                    "170, Sector 19D, Satara Plaza, Vashi, Navi Mumbai 400705, India"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "h4",
+                  "children": [
+                    "Esperer Nutrition UK Ltd."
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "children": [
+                    "International Business House, 12 Constance Street, London, E16, 2DQ"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "h4",
+                  "children": [
+                    "Esperer Global LLC — UAE"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "children": [
+                    "Regal Tower, Business Bay, 18th Floor, Dubai, UAE"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "h4",
+                  "children": [
+                    "Esperer Nutrition — North America"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "children": [
+                    "Unit #11, 142 Belmont Drive, Somerset, New Jersey 08873, USA"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "card",
+              "children": [
+                {
+                  "tag": "h4",
+                  "children": [
+                    "Esperer Nutrition AU Pty. Ltd."
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "children": [
+                    "Unit 7–12, 16 Rob Place, Vineyard NSW 2765, Australia"
+                  ]
+                }
+              ]
+            }
+          ],
+          "id": "offices"
+        },
+        {
+          "tag": "div",
+          "class": "section",
+          "children": [
+            {
+              "tag": "p",
+              "class": "body-copy",
+              "children": [
+                "Email: businessinquiries@esperernutrition.com"
+              ]
+            }
+          ],
+          "id": "email"
+        }
+      ]
+    }
+  },
+  "footer": {
+    "tag": "div",
+    "class": "sitefooter",
+    "children": [
+      {
+        "tag": "div",
+        "class": "footcols",
+        "children": [
+          {
+            "tag": "div",
+            "children": [
+              {
+                "tag": "h5",
+                "children": [
+                  "Esperer Nutrition"
+                ]
+              },
+              {
+                "tag": "span",
+                "children": [
+                  "Science that nourishes. Care that heals. Part of Esperer Group's mission to support patients through every stage of the cancer journey."
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "children": [
+              {
+                "tag": "h5",
+                "children": [
+                  "Products"
+                ]
+              },
+              {
+                "tag": "span",
+                "children": [
+                  "Es-Fortitude Nourish"
+                ]
+              },
+              {
+                "tag": "span",
+                "children": [
+                  "Es-Fortitude Protect"
+                ]
+              },
+              {
+                "tag": "span",
+                "children": [
+                  "Es-Fortitude Recover"
+                ]
+              },
+              {
+                "tag": "span",
+                "children": [
+                  "Es-Invigour"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "children": [
+              {
+                "tag": "h5",
+                "children": [
+                  "Science"
+                ]
+              },
+              {
+                "tag": "span",
+                "children": [
+                  "DiNI Axis"
+                ]
+              },
+              {
+                "tag": "span",
+                "children": [
+                  "Clinical Evidence"
+                ]
+              },
+              {
+                "tag": "span",
+                "children": [
+                  "Published Research"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "children": [
+              {
+                "tag": "h5",
+                "children": [
+                  "Tools"
+                ]
+              },
+              {
+                "tag": "span",
+                "children": [
+                  "Nutra-IQ"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "children": [
+              {
+                "tag": "h5",
+                "children": [
+                  "Company"
+                ]
+              },
+              {
+                "tag": "span",
+                "href": "/about",
+                "children": [
+                  "About Us"
+                ]
+              },
+              {
+                "tag": "span",
+                "children": [
+                  "Our Founder"
+                ]
+              },
+              {
+                "tag": "span",
+                "children": [
+                  "Careers"
+                ]
+              },
+              {
+                "tag": "span",
+                "href": "/contact",
+                "children": [
+                  "Contact"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "class": "footbottom",
+        "children": [
+          {
+            "tag": "span",
+            "children": [
+              "Mumbai (HQ): 4BA, 4th Floor, B Wing, Gundecha Onclave, Khairani Road, Sakinaka, Andheri East, Mumbai 400072 · Toll-Free: 1800 890 2671"
+            ]
+          },
+          {
+            "tag": "span",
+            "children": [
+              "© 2026 Esperer Nutrition. Part of Esperer Group."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

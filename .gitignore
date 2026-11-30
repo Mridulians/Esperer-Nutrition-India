@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Private interest registrations and local verification output
+.data/
+.tmp-check/
+.env

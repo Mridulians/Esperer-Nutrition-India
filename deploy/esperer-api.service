@@ -1,0 +1,22 @@
+[Unit]
+Description=Esperer Nutrition interest registration API
+After=network.target
+
+[Service]
+Type=simple
+User=esperer
+Group=esperer
+WorkingDirectory=/opt/esperer
+EnvironmentFile=/etc/esperer/api.env
+ExecStart=/usr/bin/node /opt/esperer/server/interest.mjs
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/esperer
+
+[Install]
+WantedBy=multi-user.target

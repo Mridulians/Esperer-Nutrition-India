@@ -1,67 +1,46 @@
-# Esperer Nutrition — homepage design previews
+# Esperer Nutrition — India
 
-Seven responsive React homepage treatments for client comparison:
+Standalone Indian website. This folder contains one React application and one production build, with no country-selection or regional override layer. The seven current pages and their design remain unchanged.
 
-| Route | Design | Theme file |
-| --- | --- | --- |
-| `/home1` (also `/`) | Original homepage | `src/pages/Home1/Home1.css` |
-| `/home2` | Organic: ivory, aqua and clay; curved imagery | `src/pages/Home2/Home2.css` |
-| `/home3` | Cinematic: photography, forest and turquoise | `src/pages/Home3/Home3.css` |
-| `/home4` | Signature: split hero, sage and cream, floating research standards | `src/pages/Home4/Home4.css` |
-| `/home5` | Continuum: translucent turquoise ribbons and warm ivory | `src/pages/Home5/Home5.css` |
-| `/home6` | Breakthrough: diamond geometry, turquoise and lime | `src/pages/Home6/Home6.css` |
-| `/home7` | Immersive: expanding photography, scroll-driven scenes and light/dark transitions | `src/pages/Home7/Home7.css` |
+## Local development
 
-Use the bottom design selector to compare. Add `?present=1` to any route to hide the selector for presentation, e.g. `/home4?present=1`.
-
-## Run and verify
+Use Node.js 22.12 or later.
 
 ```sh
-npm install
-npm run dev
-npm run build
+npm ci
+npm run start:api
+# In another terminal:
+npm run dev -- --host 127.0.0.1 --port 5174
+```
+
+## Verify and build
+
+```sh
 npm run check:content
-npm run check:concepts
-npm run check:home7
+npm run check:api
+npm run build
 ```
 
-## Content and styling
+`dist/` contains the Indian site's production output. `npm run preview` serves that build. `npm run lint` is available separately.
 
-The original homepage components live in `src/pages/Home1/components`. Home1–Home4 reuse that content through `src/pages/shared/HomeLayout.jsx`. Their seven groups are Header, Hero, Purpose, Services, Research, Testimonials and Footer; the existing contact section remains part of Footer. These four designs are preserved.
+## Structure
 
-Home5 and Home6 use the original wireframe copy through `src/pages/shared/enWireframeContent.js` and `ENConceptPage.jsx`. Their eight content sections are Hero, Esperer Group, Statistics, Two Sciences, Thinking, Nutrition as Treatment, Clinical Evidence and Contact, plus header and footer. All body paragraphs and descriptions, including footer text, are 16px. Eyebrows and headings follow their design hierarchy. Colours and font families are declared at the top of each design's stylesheet.
+- `src/App.jsx`: the seven page routes, using the en-IN locale.
+- `src/content/wireframe.json`: exact source content for the Indian website.
+- `content-source/`: the supplied wireframe, preserved unchanged.
+- `src/components/content/`: section rendering and homepage slider.
+- `src/components/layout/`: header and footer reused within this site.
+- `src/styles/site.css`: this site's global colours, typography and responsive styles.
+- `src/hooks/useSiteMotion.js`: existing scroll animations.
+- `src/content/images.js`: images currently displayed on the site.
+- `server/interest.mjs`: this site's registration API.
 
-Both new designs use text-free artwork derived from the selected reference images. Real HTML supplies all headings, paragraphs, links and buttons. Each section uses a separate crop of its artwork, allowing its height to grow for readable text. Mobile layouts rearrange the text and crop the imagery. At desktop sizes, the composition follows the selected references; 16px copy and browser font rendering mean the resulting page is not a literal pixel-for-pixel screenshot.
+See [the content audit](docs/CONTENT-AUDIT.md) for unfinished entries in the supplied wireframe. International office addresses in that source are company content, not separate website configurations, and remain unchanged.
 
-To compare every content string directly with the original supplied file:
+## Indian site deployment
 
-```sh
-npm run check:concepts -- "D:/downloads/esperer-nutrition-wireframe.html"
-```
+`deploy/nginx.conf.example` contains one site only. Replace `en-india.example.com` with the real Indian domain and upload `dist/` to the configured document root. Test the Nginx configuration and enable HTTPS before launch. No server or domain changes have been performed.
 
-Home5/6 contact buttons open the email application addressed to the wireframe's `businessinquiries@esperernutrition.com`. Section links work within each preview. Product, founder and careers links lead to the relevant homepage section until their separate pages are built. No message is sent automatically.
+The optional registration API uses `deploy/esperer-api.service` and `deploy/api.env.example`. Replace the allowed origin with the Indian domain. Keep registration storage outside the web root, owned by the API service account; it defaults to `.data/interest` locally and `/var/lib/esperer/interest` in the deployment template. Records are stored privately, not emailed automatically. The API still validates input and consent and applies origin, size and rate limits.
 
-Each homepage stylesheet defines its colour and font variables at the top. Shared responsive layout and animation rules live in `src/pages/shared/HomeLayout.css`. Icons use `react-icons/fi`. Entry reveals, photo movement, floating accents and hover transitions run without animation toggle controls.
-
-Home4 moves the existing research standards into its floating hero strip; the content appears exactly once. The content check compares rendered copy across versions and verifies the common structure. This preview preserves the existing homepage copy, rather than replacing it with the separate wireframe copy.
-
-The contact and newsletter forms retain their existing email-client (`mailto:`) behaviour. Existing contact details, social destinations and legal placeholder links still need confirmation before production launch.
-
-## Home 7 — immersive direction
-
-Home 7 preserves the original seven groups: Header, Hero, Purpose, Services, Research, Testimonials and Contact/Footer. Its copy check verifies all 47 original heading/paragraph blocks and all nine testimonials. Home 1–6 are unchanged.
-
-The Alethia reference informs the large typography, expanding hero image, sticky scroll sequences, word reveals, image parallax and circular hover controls. This implementation uses original EN photography and a lightweight animated particle canvas; it does not reproduce Alethia's proprietary 3D assets. GSAP ScrollTrigger controls the scroll sequences and cleans up when switching designs. Animations run without toggles. Colours and typography are defined at the top of `Home7.css`; body text starts at 16px.
-
-The research photograph is generated concept imagery; provenance is in `src/assets/home7/README.md`. Contact and newsletter forms retain email-client behaviour, with required-field validation. Legal dialogs explicitly remain preview placeholders. For a clean client preview use `/home7?present=1`.
-
-## Images
-
-Existing assets are retained. `src/assets/en-care.png` and `src/assets/en-cinematic.png` are AI-generated concept photography for these previews, not photographs of actual EN patients or staff.
-
-- Care image direction: compassionate Indian nutrition professional and adult patient in a bright, natural clinic; warm, hopeful consultation; no text or logos.
-- Cinematic image direction: hopeful Indian woman beside a sunlit window on the right, with calm forest-green negative space on the left for the homepage title; no text or logos.
-
-New imagery and layouts are design proposals for client selection.
-
-The new reference artwork in `src/assets/concepts/` was prepared using the built-in imagegen tool. Its extraction prompts and source information are in `src/assets/concepts/README.md`.
+Future changes will be made page by page and section by section in this Indian site.
