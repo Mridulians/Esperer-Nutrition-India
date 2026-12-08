@@ -1,0 +1,79 @@
+/* Inherits the global EN colours and DM Sans typography. */
+.science-showcase {
+  --science-accent: var(--en-teal);
+  --science-light: var(--en-cyan);
+  --science-surface: var(--en-mist);
+  background: var(--en-white) !important;
+}
+.science-showcase .section-intro { max-width: 1000px; margin-bottom: 50px; }
+.science-presentations { display: grid; gap: 28px; }
+.science-presentation { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; min-height: 350px; overflow: hidden; border-radius: 8px; isolation: isolate; }
+.science-therapy { background: var(--science-surface); color: var(--en-ink); border: 1px solid var(--en-line); }
+.science-assessment { background: var(--en-deep); color: var(--en-white); }
+.science-presentation-copy { padding: clamp(28px, 3.5vw, 58px); }
+.science-presentation-copy h3 { font-size: clamp(32px, 3.3vw, 50px); line-height: 1.1; margin-bottom: 22px; }
+.science-presentation-copy p { font-size: 16px; line-height: 1.75; max-width: 490px; }
+.science-presentation-copy .wf-link { margin-top: 26px; padding-bottom: 10px; }
+.science-assessment .science-presentation-copy { grid-column: 2; grid-row: 1; }
+.science-assessment .science-presentation-visual { grid-column: 1; grid-row: 1; }
+.science-assessment .wf-link { color: var(--science-light); }
+.science-presentation-visual { padding: 40px 32px; position: relative; }
+.science-therapy .science-presentation-visual { background: radial-gradient(ellipse at center, #fff 0%, transparent 70%); }
+.therapy-pathway { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); position: relative; gap: 12px; padding: 35px 0; }
+.therapy-phase { text-align: center; position: relative; }
+.therapy-phase-symbol { width: clamp(58px, 6.6vw, 96px); height: clamp(75px, 8vw, 116px); margin: 0 auto 24px; display: grid; place-items: center; color: var(--science-accent); border: 1px solid #14777d38; background: var(--en-white); border-radius: 20px 5px 20px 5px; box-shadow: 0 14px 30px #14777d09; animation: therapy-step 10s calc(var(--phase) * 2.5s) infinite; }
+.therapy-phase-symbol svg { width: 34px; height: 34px; stroke-width: 1.5; }
+.therapy-phase-name { font-size: 16px; font-weight: 600; }
+.therapy-phase-tick { display: block; width: 22px; height: 3px; margin: 15px auto 0; background: var(--science-accent); opacity: .35; }
+.therapy-track { position: absolute; top: 89px; left: 10%; right: 10%; height: 2px; background: #14777d30; overflow: hidden; }
+.therapy-track span { display: block; height: 100%; width: 30%; background: var(--science-accent); animation: therapy-travel 10s linear infinite; }
+.assessment-flow { position: relative; height: 280px; width: 100%; max-width: 560px; margin: auto; }
+.assessment-connectors { position: absolute; inset: 0; width: 100%; height: 100%; stroke: #a1e3e33b; stroke-width: 1.3; }
+.assessment-connectors .assessment-signal { stroke: var(--science-light); stroke-dasharray: 14 65; animation: assessment-transfer 6s linear infinite; }
+.assessment-input { position: absolute; left: 5%; width: 22%; height: 54px; border: 1px solid #a1e3e34d; border-radius: 5px; display: grid; grid-template-columns: 28px 1fr; align-content: center; gap: 7px 8px; padding: 12px; background: var(--en-deep); color: var(--science-light); }
+.assessment-input svg { grid-row: span 2; width: 23px; height: 23px; align-self: center; }
+.assessment-input span { display: block; height: 2px; background: #a1e3e366; align-self: center; }
+.assessment-input span:last-child { width: 65%; }
+.input-person { top: 10%; }
+.input-record { top: 41%; }
+.input-health { top: 72%; }
+.assessment-core { position: absolute; left: 46%; top: 34%; width: 18%; aspect-ratio: 1; background: var(--en-teal); border: 1px solid var(--en-turquoise); border-radius: 12px; display: grid; place-items: center; color: var(--en-white); box-shadow: 0 0 65px #40abb02e; overflow: hidden; }
+.assessment-core > svg { width: 52%; height: 52%; stroke-width: 1.2; }
+.assessment-scan { position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--science-light); box-shadow: 0 0 15px var(--science-light); animation: assessment-scan 4s ease-in-out infinite; }
+.assessment-output { position: absolute; right: 0; top: 31%; width: 22%; min-height: 105px; padding: 18px; border-radius: 5px; background: var(--en-mist); color: var(--science-accent); box-shadow: 0 20px 50px #0002; }
+.assessment-output > svg { width: 30px; height: 30px; margin-bottom: 12px; }
+.assessment-output i { display: block; width: 100%; height: 3px; margin-bottom: 7px; background: var(--en-turquoise); opacity: .5; }
+.assessment-output i:last-child { width: 60%; }
+@keyframes therapy-step { 0%, 24%, 100% { transform: translateY(0); background: var(--en-white); color: var(--science-accent); } 5%, 20% { transform: translateY(-9px); background: var(--science-accent); color: var(--en-white); box-shadow: 0 18px 35px #14777d22; } }
+@keyframes therapy-travel { from { transform: translateX(-100%); } to { transform: translateX(440%); } }
+@keyframes assessment-transfer { to { stroke-dashoffset: -158; } }
+@keyframes assessment-scan { 0%, 100% { top: 0; opacity: 0; } 15%, 85% { opacity: .65; } 90% { top: 100%; opacity: 0; } }
+@media(max-width:1000px) {
+  .science-presentation { grid-template-columns: 1fr 1fr; }
+  .science-presentation-visual { padding: 25px 18px; }
+  .therapy-pathway { gap: 6px; }
+  .therapy-phase-symbol { width: 56px; height: 78px; }
+  .therapy-track { top: 73px; }
+  .assessment-input { padding: 8px; grid-template-columns: 23px 1fr; gap: 5px; }
+  .assessment-output { padding: 12px; }
+}
+@media(max-width:760px) {
+  .science-presentation { grid-template-columns: 1fr; }
+  .science-assessment .science-presentation-copy,
+  .science-assessment .science-presentation-visual { grid-column: auto; grid-row: auto; }
+  .science-presentation-copy { padding: 30px 26px 12px; }
+  .science-presentation-visual { padding: 20px 20px 30px; }
+  .therapy-phase-symbol { width: clamp(52px,12vw,78px); height: 88px; }
+  .therapy-phase-name { font-size: 16px; }
+  .therapy-track { top: 79px; }
+  .assessment-flow { height: 260px; }
+  .science-showcase .section-intro { margin-bottom: 32px; }
+}
+@media(max-width:380px) {
+  .science-presentation-copy { padding-left: 20px; padding-right: 20px; }
+  .science-presentation-visual { padding-left: 10px; padding-right: 10px; }
+  .therapy-pathway { gap: 0; }
+  .therapy-phase-symbol { width: 49px; }
+  .assessment-input { grid-template-columns: 1fr; justify-items: center; }
+  .assessment-input span { display: none; }
+}

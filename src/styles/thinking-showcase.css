@@ -1,0 +1,66 @@
+/* Shared EN tokens keep the science foundation consistent with the homepage. */
+.foundation-section {
+  --foundation-dark: var(--en-deep);
+  --foundation-accent: var(--en-teal);
+  --foundation-light: var(--en-cyan);
+  background: var(--en-paper) !important;
+}
+.foundation-heading { display: flex; align-items: flex-end; gap: 7%; margin-bottom: 45px; }
+.foundation-heading h2 { font-size: clamp(36px,4.2vw,64px); max-width: 760px; margin: 0; }
+.foundation-heading > span { flex: 1; height: 1px; background: var(--en-line); margin-bottom: 12px; }
+.foundation-spread { display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border-radius: 8px; border: 1px solid var(--en-line); }
+.foundation-panel { padding: clamp(28px,3.2vw,52px); display: flex; flex-direction: column; min-width: 0; }
+.foundation-axis { color: var(--en-white); background: radial-gradient(ellipse at 100% 80%, #14777d55, transparent 70%), var(--foundation-dark); }
+.foundation-partner { background: var(--en-white); color: var(--en-ink); }
+.foundation-copy .wf-card { margin: 0; border: 0; padding: 0; background: transparent; border-radius: 0; transform: none; }
+.foundation-copy .wf-card h3 { font-size: clamp(32px,3.1vw,46px); margin-bottom: 18px; }
+.foundation-copy p { font-size: 16px; line-height: 1.75; max-width: 470px; }
+.foundation-copy { min-height: 145px; }
+.foundation-biology { padding-top: 28px; margin: auto 0; }
+.biology-system-row { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+.biology-system { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 15px; color: var(--foundation-light); }
+.biology-system > svg { width: 38px; height: 38px; stroke-width: 1.4; }
+.biology-system > span { font-size: 16px; line-height: 1.35; color: var(--en-paper); min-height: 44px; }
+.biology-connections { display: block; width: 100%; height: 80px; stroke: #a1e3e345; stroke-width: 1.3; }
+.biology-connections .biology-signal { stroke: var(--foundation-light); stroke-dasharray: 18 100; animation: biology-transmit 7s linear infinite; }
+.biology-gut { width: 108px; padding: 15px; margin: 0 auto; display: flex; align-items: center; justify-content: center; gap: 12px; border: 1px solid #a1e3e366; border-radius: 5px; background: #14777d50; color: var(--foundation-light); }
+.biology-gut > svg { width: 30px; height: 30px; }
+.biology-gut > span { font-size: 16px; }
+.foundation-research { display: flex; align-items: center; gap: 22px; min-height: 270px; margin: auto 0; }
+.foundation-institute { flex: 0 0 35%; }
+.foundation-institute img { width: 100%; height: auto; }
+.foundation-focus-list { list-style: none; padding: 0; margin: 0; flex: 1; min-width: 0; }
+.foundation-focus-list li { display: flex; align-items: center; gap: 12px; padding: 17px 4px 17px 13px; border-bottom: 1px solid var(--en-line); position: relative; font-size: 16px; line-height: 1.4; }
+.foundation-focus-list li:last-child { border-bottom: 0; }
+.foundation-focus-list li::before { content: ''; position: absolute; left: 0; top: 15%; width: 2px; height: 70%; background: var(--foundation-accent); transform: scaleY(0); transform-origin: top; animation: research-focus-pass 12s calc(var(--focus) * 3s) infinite; }
+.foundation-focus-list svg { width: 22px; height: 22px; flex-shrink: 0; color: var(--foundation-accent); stroke-width: 1.5; }
+.foundation-destination { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-top: 36px; padding-top: 22px; border-top: 1px solid var(--en-line); color: var(--foundation-accent); font-size: 16px; font-weight: 500; }
+.foundation-axis .foundation-destination { border-color: #a1e3e340; color: var(--foundation-light); }
+.foundation-destination svg { width: 28px; height: 28px; transition: transform .3s; }
+.foundation-destination:hover svg { transform: translate(3px,-3px); }
+.foundation-destination:focus-visible { outline: 2px solid currentColor; outline-offset: 6px; }
+@keyframes biology-transmit { to { stroke-dashoffset: -236; } }
+@keyframes research-focus-pass { 0%,25%,100% { transform: scaleY(0); opacity: 0; } 5%,20% { transform: scaleY(1); opacity: 1; } }
+@media(max-width:1050px) {
+  .foundation-panel { padding: 30px; }
+  .foundation-research { gap: 10px; }
+  .foundation-institute { flex-basis: 28%; }
+  .foundation-focus-list li { padding-left: 9px; gap: 8px; }
+}
+@media(max-width:800px) {
+  .foundation-spread { grid-template-columns: 1fr; }
+  .foundation-panel { padding: 32px; }
+  .foundation-copy { min-height: 0; }
+  .foundation-biology { margin: 8px auto 0; width: 100%; max-width: 520px; }
+  .foundation-research { margin-top: 24px; gap: 30px; min-height: 240px; }
+  .foundation-institute { flex-basis: 32%; max-width: 180px; }
+  .foundation-heading > span { display: none; }
+}
+@media(max-width:440px) {
+  .foundation-panel { padding: 28px 22px; }
+  .biology-system > svg { width: 30px; height: 30px; }
+  .biology-system > span { min-height: 66px; }
+  .foundation-research { flex-direction: column; align-items: stretch; gap: 22px; }
+  .foundation-institute { width: 150px; max-width: none; margin: 0 auto; flex-basis: auto; }
+  .foundation-focus-list li { padding-top: 14px; padding-bottom: 14px; }
+}

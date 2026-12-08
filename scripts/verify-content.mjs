@@ -32,6 +32,7 @@ try {
    console.log(`${key}: ${page.sections.length} sections, ${expected.length} verbatim strings verified for the Indian site.`);
  }
  console.log('Wireframe source checksum and all seven rendered pages passed.');
- assert.equal(photographs.size, 21, 'All 21 photograph placements must have distinct assets');
- console.log('All 21 photograph placements use distinct WebP assets.');
+ // The two homepage science presentations now use native animated diagrams.
+ assert.equal(photographs.size, 19, 'All 19 photograph placements must have distinct assets');
+ console.log('All 19 photograph placements use distinct WebP assets.');
 }finally{await server.close();}

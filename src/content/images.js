@@ -5,11 +5,9 @@ import family from '../assets/images/family-bright.webp';
 import consultation from '../assets/images/consultation-bright.webp';
 import research from '../assets/images/research-bright.webp';
 import groupLogo from '../assets/brand/esperer-group.png';
-import eonFormulation from '../assets/images/eon-formulation.webp';
-import nutraTechnology from '../assets/images/nutra-iq-assessment.webp';
-import nutritionEvidence from '../assets/images/nutrition-evidence.webp';
+import nutritionEvidence from '../assets/images/clinical-patient-care.webp';
 
-export const images = { logo, nutraLogo, eiomsLogo, family, consultation, research, groupLogo, eonFormulation, nutraTechnology, nutritionEvidence };
+export const images = { logo, nutraLogo, eiomsLogo, family, consultation, research, groupLogo, nutritionEvidence };
 export const wireframeImages = {
   'img-hero-hug': family, 'img-joy-wave': family,
   'img-home-care': consultation, 'img-child-iv': consultation,
